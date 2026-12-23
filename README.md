@@ -323,8 +323,10 @@ If you would like to contribute:
 
 **Subhadip Chaulya**
 
-Computer Science and Engineering Student  
-Specialization: Artificial Intelligence & Machine Learning
+- 👤 **University:** Adamas University
+- 👤 **Department:** Computer Science and Engineering
+- 👤 **Specialization:** Artificial Intelligence and Machine Learning
+- 📍 **Project:** KrishiBondhu
 
 ---
 
