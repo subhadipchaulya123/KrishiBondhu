@@ -237,4 +237,109 @@ Example listing document:
 ```json
 {
   "ownerId": "AUTHENTICATED_USER_UID",
-  "crop
+  "cropName": "Rice",
+  "quantity": "100 kg",
+  "price": "2500",
+  "imageUrl": "CLOUDINARY_IMAGE_URL"
+}
+```
+
+The actual fields depend on the listing implementation.
+
+### Firestore Security
+
+Listing creation should require an authenticated user.
+
+The listing owner must match the currently authenticated Firebase user:
+
+```javascript
+request.auth != null &&
+request.resource.data.ownerId == request.auth.uid
+```
+
+Always configure and test Firestore Security Rules before deploying the application.
+
+---
+
+## 📸 Application Screenshots
+
+Screenshots will be added here as the application UI is finalized.
+
+| Home Screen | Marketplace | Farmer Dashboard |
+|---|---|---|
+| Coming Soon | Coming Soon | Coming Soon |
+
+---
+
+## 📦 APK Download
+
+The Android APK will be published through the project's GitHub Releases.
+
+**Latest Release:** Coming Soon
+
+---
+
+## 🔒 Security & Privacy
+
+- Firebase Authentication is used for user identity.
+- Firestore Security Rules should restrict unauthorized database access.
+- Listing ownership should be verified using Firebase UID.
+- Private API credentials must not be committed to GitHub.
+- Cloudinary uploads should use appropriately restricted upload presets.
+- User data should only be accessible according to the application's security rules.
+
+---
+
+## 🗺️ Future Roadmap
+
+- [ ] Complete mobile OTP authentication.
+- [ ] Improve farmer and buyer profile management.
+- [ ] Complete crop listing creation and management.
+- [ ] Improve marketplace functionality.
+- [ ] Integrate AI Crop Doctor.
+- [ ] Add Bengali voice assistant.
+- [ ] Add weather-based agricultural recommendations.
+- [ ] Implement notifications.
+- [ ] Improve accessibility and low-bandwidth support.
+- [ ] Release a stable production version.
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and feedback are welcome.
+
+If you would like to contribute:
+
+1. Fork this repository.
+2. Create a new branch.
+3. Make your changes.
+4. Commit your changes.
+5. Open a Pull Request.
+
+---
+
+## 👨‍💻 Developer
+
+**Subhadip Chaulya**
+
+Computer Science and Engineering Student  
+Specialization: Artificial Intelligence & Machine Learning
+
+---
+
+## 📄 License
+
+This project is currently under development.
+
+A formal open-source license can be added when the project is ready for public distribution.
+
+---
+
+<p align="center">
+  <b>🌱 KrishiBondhu — Empowering Farmers Through Technology 🌾</b>
+</p>
+
+<p align="center">
+  Made with ❤️ for the farming community.
+</p>
