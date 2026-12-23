@@ -159,7 +159,7 @@ Before running the project, make sure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/KrishiBondhu.git
+git clone https://github.com/subhadipchaulya123/KrishiBondhu.git
 ```
 
 ### 2. Open the Project
