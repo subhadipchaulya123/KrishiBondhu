@@ -23,7 +23,7 @@ in one Android application.**
   </a>
 </p>
 
-** ------------------------------------------------------------------------
+### ------------------------------------------------------------------------
 
 [![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
@@ -41,7 +41,7 @@ Releases**](https://github.com/subhadipchaulya123/KrishiBondhu/releases)
 Issue**](https://github.com/subhadipchaulya123/KrishiBondhu/issues)
 
 
-** ------------------------------------------------------------------------
+### ------------------------------------------------------------------------
 
 ## 📖 Contents
 
