@@ -13,7 +13,7 @@ in one Android application.**
 
 <p align="center">
   <a href="https://github.com/subhadipchaulya123/KrishiBondhu/releases/latest">
-    <strong>📥 Download Latest Version (v1.2.1)</strong>
+    <strong>📥 Download Latest Version (v1.1)</strong>
   </a>
 </p>
 
