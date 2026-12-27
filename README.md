@@ -22,6 +22,7 @@ in one Android application.**
     View All Versions
   </a>
 </p>
+
 ------------------------------------------------------------------------
 
 [![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
