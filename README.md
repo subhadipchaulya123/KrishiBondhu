@@ -1,4 +1,4 @@
-
+::: {align="center"}
 # 🌱 KrishiBondhu (কৃষিবন্ধু)
 
 ### A Multilingual Digital Agriculture & Farmer--Buyer Platform
