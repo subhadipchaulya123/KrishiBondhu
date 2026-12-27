@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+app/google-services.json
+*.iml
+
+# Backend secrets and local dependencies
+.env
+**/.env
+**/node_modules/
+service-account*.json
+firebase-admin*.json
+
+# Local backup archives
+backup/

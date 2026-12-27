@@ -1,0 +1,59 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function userProfileExists() {
+      return signedIn()
+        && exists(
+          /databases/$(database)/documents/users/$(request.auth.uid)
+        );
+    }
+
+    function userRole() {
+      return get(
+        /databases/$(database)/documents/users/$(request.auth.uid)
+      ).data.role;
+    }
+
+    function validRole(role) {
+      return role in ['farmer', 'buyer'];
+    }
+
+    match /users/{userId} {
+      allow read: if signedIn()
+        && request.auth.uid == userId;
+
+      allow create: if signedIn()
+        && request.auth.uid == userId
+        && validRole(request.resource.data.role);
+
+      allow update, delete: if false;
+    }
+
+    match /listings/{listingId} {
+      allow read: if signedIn();
+
+      allow create: if userProfileExists()
+        && validRole(userRole())
+        && request.resource.data.ownerId == request.auth.uid
+        && request.resource.data.role == userRole()
+        && request.resource.data.status in ['available', 'sold'];
+
+      allow update: if userProfileExists()
+        && resource.data.ownerId == request.auth.uid
+        && request.resource.data.ownerId == resource.data.ownerId
+        && request.resource.data.role == resource.data.role
+        && request.resource.data.id == listingId
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.status in ['available', 'sold'];
+
+      allow delete: if signedIn()
+        && resource.data.ownerId == request.auth.uid;
+    }
+  }
+}

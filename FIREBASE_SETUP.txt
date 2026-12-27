@@ -1,0 +1,63 @@
+KrishiBondhu Firebase setup
+
+1. Android package: in.krishibondhu.app
+2. Add the Android app in Firebase Console and place its google-services.json at app/google-services.json.
+3. Enable Firebase Authentication providers: Email/Password, Phone, and Google.
+4. Add SHA-1 and SHA-256 fingerprints in Firebase for Google/Phone Authentication and download the updated google-services.json.
+5. Create Cloud Firestore and publish firestore.rules.
+6. Enable Firebase Storage and publish storage.rules.
+7. For AI Crop Doctor, create a Firebase Admin SDK service account for the same project and configure GOOGLE_APPLICATION_CREDENTIALS only on the ai-server host. Never place this JSON in the Android project or Git.
+8. Never commit google-services.json, Firebase service-account JSON, Sarvam API keys, Gemini API keys or mail credentials.
+
+Authentication notes:
+- Mobile OTP uses Firebase Phone Authentication.
+- Email/password uses a KrishiBondhu app password. Outlook/Zoho addresses work as ordinary email addresses; their mailbox passwords are not used.
+- Firebase email verification sends a link, not an email OTP.
+- Google sign-up can link a KrishiBondhu app password when the user sets one during registration.
+
+Password recovery and password settings
+- Email login users: on the Existing User > Email screen, enter the email and tap Forgot password. Firebase sends a reset email. Open the link and choose a new password, then return to the app and log in with it.
+- Email login users can change their password from Settings. They must enter the current password and the new password; Firebase requires a recent sign-in for this sensitive operation.
+- Phone OTP users can open Settings after verifying their phone, enter an email address and choose a password. The app links that email/password credential to the currently signed-in phone account. They can then use either phone OTP or email/password. If Firebase says the session is too old, sign out and verify the phone again, then retry.
+- Google users can similarly add an email/password credential from Settings. Use the Google account email, and keep the app password separate from the Google password.
+- Never store user passwords in Firestore or ask for a Gmail/Outlook/Zoho mailbox password.
+
+Firebase Console step-by-step
+A. Create project and Android app
+1. Open https://console.firebase.google.com/ and choose Add project.
+2. Give it a project name such as KrishiBondhu. Google Analytics is optional for this MVP.
+3. In Project overview, choose Add app > Android.
+4. Enter exactly: in.krishibondhu.app
+5. Download google-services.json and copy it into the project at KrishiBondhu/app/google-services.json.
+6. Do not rename the file. Do not put service-account JSON or API keys in the Android app.
+
+B. Enable sign-in methods
+1. Open Build > Authentication > Get started.
+2. In Sign-in method, enable Email/Password (the password-based option).
+3. Enable Phone.
+4. Enable Google and select a project support email. Save.
+5. In Authentication > Settings, add the app's SHA-1 and SHA-256 fingerprints. In Android Studio's terminal run: gradlew signingReport (Windows PowerShell: .\gradlew signingReport). Copy the debug SHA-1 and SHA-256 into Firebase Project settings > Your apps > Android app fingerprints.
+6. Download google-services.json again after enabling Google and adding fingerprints; replace app/google-services.json.
+7. In Authentication > Settings > SMS region policy, allow India for testing/launch. Firebase may require billing or have SMS quotas/anti-abuse limits; review the console before real OTP testing.
+8. In Authentication > Templates, customize the Password reset email and Email address verification email (sender name, subject and message where supported).
+
+C. Create database and photo storage
+1. Open Build > Firestore Database > Create database. Start in production mode.
+2. Open the Rules tab and publish the project's firestore.rules file contents.
+3. Open Build > Storage > Get started. Create the default bucket.
+4. Open Storage > Rules and publish the project's storage.rules contents.
+5. Test rules using Firebase Rules Playground and two test accounts (one farmer, one buyer). Do not use permissive test rules in production.
+
+D. Build and install
+1. Open the KrishiBondhu folder in Android Studio.
+2. Install JDK 17 and Android SDK Platform 35 if prompted.
+3. Confirm app/google-services.json exists, then click Sync Project with Gradle Files.
+4. Connect an Android phone with USB debugging enabled, or start an emulator with Google Play services.
+5. Click Run, or use Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. Debug APK output: app/build/outputs/apk/debug/app-debug.apk
+7. Test: email sign-up + verification, email login + forgot password, phone OTP sign-up/login, Google login, profile role, listing photo upload, buyer browsing/contact, and password add/change.
+
+E. Before publishing
+- Set up and deploy the translation-server and ai-server as described in README.md; add their HTTPS URLs to gradle.properties and rebuild.
+- Review Firestore and Storage rules, phone-number visibility, privacy policy, consent, abuse prevention and data deletion.
+- Test OTP delivery and all sign-in providers on physical devices. Firebase configuration is project-specific; the source ZIP does not contain your private Firebase configuration, and an APK built without it will not connect to your Firebase project.
