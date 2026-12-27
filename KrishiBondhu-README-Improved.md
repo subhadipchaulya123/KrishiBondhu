@@ -8,18 +8,13 @@ in one Android application.**
 ## 📦 Latest Release
 
 <p align="center">
-  <a href="https://github.com/subhadipchaulya123/KrishiBondhu/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20APK-Latest%20Version-brightgreen?style=for-the-badge" alt="Download Latest APK">
+  <a href="releases/KrishiBondhu-v1.2.1.apk">
+    <img src="https://img.shields.io/badge/⬇%20Download%20APK-v1.2.1-brightgreen?style=for-the-badge" alt="Download KrishiBondhu v1.2.1">
   </a>
-  <a href="https://github.com/subhadipchaulya123/KrishiBondhu/releases">
-    <img src="https://img.shields.io/badge/🚀%20View-All%20Releases-blue?style=for-the-badge" alt="View All Releases">
-  </a>
-</p>
-
-<p align="center">
-  <strong>Latest Version: v1.2.1</strong>
+  <br><br>
+  <strong>Current Version: v1.2.1</strong>
   <br>
-  Download the latest Android APK from GitHub Releases.
+  📱 Android APK Download
 </p>
 
 ---
