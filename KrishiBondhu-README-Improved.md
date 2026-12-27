@@ -130,35 +130,21 @@ interactions easier through:
 
 ## 👥 User Roles
 
-  -----------------------------------------------------------------------
-  Role                                Intended experience
-  ----------------------------------- -----------------------------------
-  **Farmer**                          Farmer-oriented screens and
-                                      agricultural product/listing
-                                      workflows.
+| Role | Intended Experience |
+|---|---|
+| **Farmer** | Farmer-oriented screens and agricultural product/listing workflows. |
+| **Buyer** | Buyer-oriented screens and marketplace-related workflows. |
 
-  **Buyer**                           Buyer-oriented screens and
-                                      marketplace-related workflows.
-  -----------------------------------------------------------------------
-
-Both roles belong to the same application. Shared data-entry
-behavior---especially language and location handling---should remain
-consistent across the two roles.
+Both roles belong to the same application. Shared data-entry behavior—especially language and location handling—should remain consistent across the two roles.
 
 ## 🌍 Language Experience
 
-KrishiBondhu follows a selected-language-first bilingual display
-convention.
+KrishiBondhu follows a selected-language-first bilingual display convention.
 
-  -----------------------------------------------------------------------
-  Selected app language   Primary text            Supporting text
-  ----------------------- ----------------------- -----------------------
-  English                 English                 Bengali in parentheses
-
-  Any non-English         Selected language       Bengali in parentheses
-  language                                        
-  -----------------------------------------------------------------------
-
+| Selected App Language | Primary Text | Supporting Text |
+|---|---|---|
+| English | English | Bengali (বাংলা), displayed in parentheses. |
+| Any non-English language | Selected app language | Bengali (বাংলা), displayed in parentheses. |
 **Examples**
 
 -   English selected: `Choose Language (ভাষা নির্বাচন করুন)`
