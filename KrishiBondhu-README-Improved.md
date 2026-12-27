@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 🌱 KrishiBondhu (কৃষিবন্ধু)
 
 ### A Multilingual Digital Agriculture & Farmer--Buyer Platform
@@ -20,7 +20,7 @@ Repository**](https://github.com/subhadipchaulya123/KrishiBondhu)  • 
 Releases**](https://github.com/subhadipchaulya123/KrishiBondhu/releases)
  •  [**Report an
 Issue**](https://github.com/subhadipchaulya123/KrishiBondhu/issues)
-:::
+
 
 ------------------------------------------------------------------------
 
