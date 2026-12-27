@@ -1,14 +1,10 @@
 
 # 🌱 KrishiBondhu (কৃষিবন্ধু)
 
-### A Multilingual Digital Agriculture & Farmer--Buyer Platform
+### 🌱 Smart Agriculture & Farmer-Buyer Platform And A Multilingual Digital Agriculture & Farmer--Buyer Platform
 
 **Bringing farmers, buyers, and digital agricultural assistance together
 in one Android application.**
-# 🌾 KrishiBondhu
-
-### 🌱 Smart Agriculture & Farmer-Buyer Platform
-
 <p align="center">
   <a href="https://github.com/subhadipchaulya123/KrishiBondhu/releases/latest">
     <img src="https://img.shields.io/badge/Download-Android%20APK-brightgreen?style=for-the-badge&logo=android" alt="Download KrishiBondhu APK">
@@ -26,6 +22,24 @@ in one Android application.**
     View All Versions
   </a>
 </p>
+
+---
+
+[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Firebase](https://img.shields.io/badge/Backend-Firebase-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![Cloudinary](https://img.shields.io/badge/Media-Cloudinary-3448C5?logo=cloudinary&logoColor=white)](https://cloudinary.com/)
+[![Node.js](https://img.shields.io/badge/Backend-Node.js-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+
+<p align="center">
+  <a href="https://github.com/subhadipchaulya123/KrishiBondhu"><strong>View Repository</strong></a>
+  •
+  <a href="https://github.com/subhadipchaulya123/KrishiBondhu/releases"><strong>Download Releases</strong></a>
+  •
+  <a href="https://github.com/subhadipchaulya123/KrishiBondhu/issues"><strong>Report an Issue</strong></a>
+</p>
+
 ---
 [![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
