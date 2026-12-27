@@ -273,9 +273,22 @@ Screenshots will be added here as the application UI is finalized.
 
 ## 📦 APK Download
 
-The Android APK will be published through the project's GitHub Releases.
+## Latest Release
 
-**Latest Release:** Coming Soon
+<p align="center">
+  <a href="releases/KrishiBondhu-v1.1-vc3.apk">
+    <img src="https://img.shields.io/badge/Download-APK%20v1.1-brightgreen?style=for-the-badge" alt="Download KrishiBondhu APK v1.1">
+  </a>
+</p>
+
+- **Version Name:** 1.1
+- **Version Code:** 3
+- **Application ID:** `in.krishibondhu.app`
+- **Build Type:** Debug
+- [Release Notes](releases/RELEASE_NOTES_v1.1.md)
+- [SHA256 Checksum](releases/SHA256SUMS.txt)
+
+> Note: This is a debug build, not a signed production release.
 
 ---
 
