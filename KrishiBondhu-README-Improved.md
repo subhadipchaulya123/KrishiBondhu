@@ -103,12 +103,13 @@ interactions easier through:
 -   Crop-image integration.
 -   Location information associated with user workflows.
 
-### 🌐 Multilingual interface
+### 🌐 Multilingual Interface
 
--   Selected app language is displayed as the primary language.
--   Bengali is retained as the secondary language in parentheses.
--   Location options use official English names followed by the
-    selected-language translation, where applicable.
+| Feature | Details |
+|---|---|
+| Primary Language | Displays the selected app language first. |
+| Secondary Language | Displays Bengali (বাংলা) in parentheses. |
+| Location Names | Displays the official English name first, followed by the selected app language's translation in parentheses, where applicable. |
 
 ### 🌱 Agricultural assistance
 
