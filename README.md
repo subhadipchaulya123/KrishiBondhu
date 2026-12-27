@@ -5,18 +5,27 @@
 
 **Bringing farmers, buyers, and digital agricultural assistance together
 in one Android application.**
-## 📦 Latest Release
+# 🌾 KrishiBondhu
+
+### 🌱 Smart Agriculture & Farmer-Buyer Platform
 
 <p align="center">
-  <a href="releases/KrishiBondhu-v1.2.1.apk">
-    <img src="https://img.shields.io/badge/⬇%20Download%20APK-v1.2.1-brightgreen?style=for-the-badge" alt="Download KrishiBondhu v1.2.1">
+  <a href="https://github.com/subhadipchaulya123/KrishiBondhu/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Android%20APK-brightgreen?style=for-the-badge&logo=android" alt="Download KrishiBondhu APK">
   </a>
-  <br><br>
-  <strong>Current Version: v1.2.1</strong>
-  <br>
-  📱 Android APK Download
 </p>
 
+<p align="center">
+  <a href="https://github.com/subhadipchaulya123/KrishiBondhu/releases/latest">
+    <strong>📥 Download Latest Version (v1.2.1)</strong>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/subhadipchaulya123/KrishiBondhu/releases">
+    View All Versions
+  </a>
+</p>
 ---
 [![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
