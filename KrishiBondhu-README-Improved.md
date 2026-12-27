@@ -551,8 +551,7 @@ project is available for unrestricted reuse or redistribution.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
 ### 🌱 KrishiBondhu --- Empowering Farmers Through Technology 🌾
 
 **Built with ❤️ for the farming community.**
-:::
+
