@@ -481,49 +481,44 @@ primarily for development and testing.
 -   Ensure logs and error responses do not expose credentials or
     sensitive user data.
 
-## 🧪 Testing Checklist
+```md
+## ✅ Build Verification Checklist
 
-Before sharing a build, verify the relevant flows:
+Before sharing a build, verify the following app flows:
 
--   [ ] The app launches on a supported Android device.
--   [ ] Farmer and Buyer flows open correctly.
--   [ ] Language selection is saved and restored.
--   [ ] Bilingual text ordering is correct for English and non-English
-    selections.
--   [ ] Location fields appear in the required order for both roles.
--   [ ] Mandatory location fields show a clear required indicator.
--   [ ] Block, Post Office, and Village dropdowns load the included CSV
-    data.
--   [ ] PIN Code is manually entered and accepts exactly six digits.
--   [ ] Password rules are enforced wherever password creation or update
-    is available.
--   [ ] Firebase Authentication works with configured providers.
--   [ ] Firestore operations obey deployed security rules.
--   [ ] Cloudinary image upload works with restricted configuration.
--   [ ] AI and translation services respond when correctly configured.
--   [ ] No private credentials are included in the repository or APK.
--   [ ] Backend failures are handled without crashing the Android app.
+- [ ] 📱 The app launches successfully on a supported Android device.
+- [ ] 👨‍🌾 Farmer and Buyer flows open and work correctly.
+- [ ] 💾 Language selection is saved and restored correctly.
+- [ ] 🌐 Bilingual text ordering is correct for English and non-English selections.
+- [ ] 📍 Location fields appear in the required order for both roles.
+- [ ] 🔴 Mandatory location fields show a clear required indicator.
+- [ ] 📂 Block, Post Office, and Village dropdowns load the included CSV data.
+- [ ] 🔢 PIN Code is manually entered and accepts exactly six digits.
+- [ ] 🔐 Password rules are enforced wherever password creation or updates are available.
+- [ ] 🔥 Firebase Authentication works with configured providers.
+- [ ] 🛡️ Firestore operations follow deployed security rules.
+- [ ] ☁️ Cloudinary image uploads work with restricted configuration.
+- [ ] 🤖 AI and translation services respond when correctly configured.
+- [ ] 🔒 No private credentials are included in the repository or APK.
+- [ ] ⚠️ Backend failures are handled without crashing the Android app.
 
-The repository also includes `firestore-rules-tests/`. Follow the
-scripts and instructions in that directory to run the security-rule
-tests.
+The repository also includes `firestore-rules-tests/`. Follow the scripts and instructions in that directory to run the security-rule tests.
 
 ## 🗺️ Roadmap
 
 Potential areas for continued development:
 
--   [ ] Continue improving Farmer and Buyer workflows.
--   [ ] Expand marketplace and crop-listing capabilities.
--   [ ] Extend location-data coverage beyond the currently included
-    region.
--   [ ] Improve AI Crop Doctor guidance and response quality.
--   [ ] Improve translation quality and language coverage.
--   [ ] Strengthen offline and low-bandwidth usability.
--   [ ] Expand automated Android and backend tests.
--   [ ] Review cloud security before production releases.
--   [ ] Improve accessibility for rural users.
--   [ ] Prepare a signed production release.
-
+- [ ] 👨‍🌾 Continue improving Farmer and Buyer workflows.
+- [ ] 🛒 Expand marketplace and crop-listing capabilities.
+- [ ] 📍 Extend location-data coverage beyond the currently included region.
+- [ ] 🌱 Improve AI Crop Doctor guidance and response quality.
+- [ ] 🌐 Improve translation quality and language coverage.
+- [ ] 📶 Strengthen offline and low-bandwidth usability.
+- [ ] 🧪 Expand automated Android and backend tests.
+- [ ] 🛡️ Review cloud security before production releases.
+- [ ] ♿ Improve accessibility for rural users.
+- [ ] 🚀 Prepare a signed production release.
+```
 ## 🤝 Contributing
 
 Contributions, suggestions, and bug reports are welcome.
